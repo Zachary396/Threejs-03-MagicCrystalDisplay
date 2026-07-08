@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Magic Crystal Display</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <!-- App shell -->
+    <main id="scene-shell" aria-label="Magic crystal shader display">
+      <canvas id="scene-canvas" aria-label="Magic crystal shader display"></canvas>
+      <section class="title-panel" aria-label="Project title">
+        <p>Shader Study</p>
+        <h1>Magic Crystal Display</h1>
+      </section>
+    </main>
+    <!-- Runtime import map -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.164.1/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.164.1/examples/jsm/",
+          "lil-gui": "https://cdn.jsdelivr.net/npm/lil-gui@0.19/+esm"
+        }
+      }
+    </script>
+    <!-- Project entry -->
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
